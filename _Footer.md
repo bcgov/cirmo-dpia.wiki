@@ -1,0 +1,1 @@
+This the wiki footer for BC Government's DPIA product.
