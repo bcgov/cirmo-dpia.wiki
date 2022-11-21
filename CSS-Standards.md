@@ -1,1 +1,3 @@
-This page will host our agreed upon CSS standards for DPIA.
+## Naming Conventions
+[BEM Naming Documentation](https://en.bem.info/methodology/naming-convention/)
+
