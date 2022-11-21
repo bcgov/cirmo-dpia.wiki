@@ -17,7 +17,7 @@
         commit
         commit
         checkout main
-        merge feature_branch tag: "custom_tag"
+        merge feature_branch
         commit
 ```
 
