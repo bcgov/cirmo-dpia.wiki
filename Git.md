@@ -1,4 +1,4 @@
-## GitHub Flow Docs
+# GitHub Flow
 [GitHub Flow Documentation](https://docs.github.com/en/get-started/quickstart/github-flow)
 
 ## Diagram
