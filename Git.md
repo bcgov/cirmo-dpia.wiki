@@ -27,16 +27,22 @@ First do a `git pull` on you local main branch to ensure that it is up-to-date w
 
 When starting a new bucket of work, create and checkout a feature branch, using `git checkout -b {branch_name}` with the following naming convention: 
 
-**utopia**-*{jira-ticket-#}*
+`utopia-{jira-ticket-#}`
 
-#### Note
-Scope commits into meaningful and granular changes.
+**Note**: Scope commits into meaningful and granular changes.
+
+***
+
 
 ### Create Pull Request
 Make a GitHub *Pull Request* and be ready to receive and address comments from your peers.
 
+***
+
 ### Merge
 Once the *Pull Request* has been approved, it is time to merge your feature branch into the **main** branch.
+
+***
 
 ## List of useful Git commands
 
