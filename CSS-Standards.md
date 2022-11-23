@@ -1,6 +1,7 @@
-## Technologies
+## Technologies & Modern Features
 * [Bootstrap 5](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 * [SCSS](https://sass-lang.com/documentation/syntax)
+* [CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 
 ## Naming Conventions
 Look for the _Two Dashes style_ under the _Alternative naming schemes_ heading in the following documentation:
