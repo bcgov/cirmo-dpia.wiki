@@ -1,3 +1,7 @@
+## Technologies
+* [Bootstrap 5](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
+* [SCSS](https://sass-lang.com/documentation/syntax)
+
 ## Naming Conventions
 Look for the _Two Dashes style_ under the _Alternative naming schemes_ heading in the following documentation:
 
