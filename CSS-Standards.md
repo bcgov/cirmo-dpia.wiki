@@ -3,6 +3,22 @@ Look for the _Two Dashes style_ under the _Alternative naming schemes_ heading i
 
 [BEM Naming Documentation](https://en.bem.info/methodology/naming-convention/)
 
+## Using CSS Custom Properties with SCSS
+This project utilizes element-local CSS custom property definitions wherein a `.bcgovbtn` class may declare its color to be as such: `color: --btn-clr` and then any extensions of this base class may define the value of `--btn-clr` like this: `--btn-clr: #{$text-light}`.
+
+### Example
+```
+.btn {
+  background-color: $primary-color;
+  font-family: 'BCSans', sans-serif;
+  color: var(--btn-clr); <-- this is where the magic begins
+}
+
+.btn__primary {
+  --btn-clr: #{$text-light}; <-- note the #{} syntax wrapping the SCSS variable, this is required
+}
+```  
+
 ## TL;DR
 
 When naming new CSS variables use the following convention:
